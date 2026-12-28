@@ -1,0 +1,7 @@
+.env
+credentials.json
+token.json
+*.pickle
+.venv/
+__pycache__/
+.streamlit/
